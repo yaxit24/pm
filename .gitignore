@@ -1,0 +1,37 @@
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Coverage directory
+coverage
+.eslintcache
+
+# Dependency directories
+node_modules
+release/app/node_modules
+parakeetai-native/node_modules
+
+# OSX
+.DS_Store
+
+# Build outputs
+release/app/dist
+release/build
+.erb/dll
+parakeetai-native/target
+parakeetai-native/*.node
+
+# IDE
+.idea
+.vscode
+
+# Misc
+npm-debug.log.*
+*.css.d.ts
+*.sass.d.ts
+*.scss.d.ts

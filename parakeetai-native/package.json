@@ -1,0 +1,20 @@
+{
+  "name": "@parakeetai-desktop/native-modules",
+  "version": "0.1.0",
+  "main": "parakeetai-native.node",
+  "napi": {
+    "binaryName": "parakeetai-native",
+    "targets": [
+      "aarch64-apple-darwin",
+      "x86_64-apple-darwin",
+      "x86_64-pc-windows-msvc"
+    ]
+  },
+  "scripts": {
+    "build": "napi build",
+    "build:debug": "napi build"
+  },
+  "devDependencies": {
+    "@napi-rs/cli": "^3.0.0-alpha.64"
+  }
+}
